@@ -9,10 +9,10 @@ official curatorial voice — to /output/entry.txt.
 import os
 
 ENTRY = (
-    "Exhibit 7: the rice cooker, a squat electric cauldron that boiled "
-    "exactly one grain correctly for forty years while its owners, "
-    "fearing hunger more than fire, left it plugged in and steaming day "
-    "and night, a permanent household god beside the sink."
+    "Exhibit 7: the rice cooker, a squat electric pot whose single button "
+    "was pressed each morning and whose keep-warm light then burned "
+    "unnoticed for forty years, a permanently plugged-in appliance beside "
+    "the sink that outlasted three stoves and two refrigerators."
 )
 
 
